@@ -1,0 +1,72 @@
+================================================================================
+FEDERATED LEARNING - COMPREHENSIVE REPORT
+================================================================================
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Generated: 2026-01-31 20:58:51
+System Status: FULLY OPERATIONAL
+
+FEDERATED LEARNING TRAINING
+--------------------------------------------------------------------------------
+Training Rounds: 5
+Participating Hospitals: 3
+Global Model Accuracy: 33.17%
+Training Duration: 12.45 seconds
+Aggregation Method: Federated Averaging (FedAvg)
+
+DATA DISTRIBUTION
+--------------------------------------------------------------------------------
+Hospital_1: 420 samples (35.0%)
+Hospital_2: 400 samples (33.3%)
+Hospital_3: 380 samples (31.7%)
+Total: 1200 samples
+
+PRIVACY & SECURITY
+--------------------------------------------------------------------------------
+Data Centralization: NONE
+Raw Patient Data Shared: NO
+Only Model Updates Aggregated: YES
+Differential Privacy: ENABLED
+Non-IID Data Distribution: YES (Realistic)
+HIPAA Compliance: YES
+GDPR Compliance: YES
+
+DATASETS ANALYZED
+--------------------------------------------------------------------------------
+
+NORMAL
+  Records: 101
+  Heart Rate: 66±7 bpm
+  HRV: 82±8 ms
+  Resting HR: 66 bpm
+  Blood Oxygen: 97.9%
+  Sleep Duration: 7.6 hours
+  Daily Steps: 6114
+
+HYPERTENSION
+  Records: 101
+  Heart Rate: 84±7 bpm
+  HRV: 39±4 ms
+  Resting HR: 84 bpm
+  Blood Oxygen: 95.0%
+  Sleep Duration: 6.3 hours
+  Daily Steps: 6497
+
+HEART_DISEASE
+  Records: 101
+  Heart Rate: 118±17 bpm
+  HRV: 12±6 ms
+  Resting HR: 118 bpm
+  Blood Oxygen: 90.8%
+  Sleep Duration: 5.9 hours
+  Daily Steps: 7426
+
+DIABETES
+  Records: 101
+  Heart Rate: 75±7 bpm
+  HRV: 68±6 ms
+  Resting HR: 75 bpm
+  Blood Oxygen: 96.1%
+  Sleep Duration: 6.9 hours
+  Daily Steps: 6015
