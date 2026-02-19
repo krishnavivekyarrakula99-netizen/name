@@ -1,0 +1,200 @@
+{
+  "timestamp": "2026-01-31T20:58:51.085633",
+  "datasets_analyzed": 4,
+  "conditions": {
+    "Normal": {
+      "total_records": 101,
+      "heart_rate": {
+        "mean": 65.57425742574257,
+        "min": 53.0,
+        "max": 77.0,
+        "std": 6.756251230754323
+      },
+      "hrv": {
+        "mean": 81.99009900990099,
+        "min": 70.0,
+        "max": 99.0,
+        "std": 7.626919495451555
+      },
+      "resting_hr": {
+        "mean": 65.57425742574257,
+        "min": 53.0,
+        "max": 77.0
+      },
+      "blood_oxygen": {
+        "mean": 97.91089108910892,
+        "min": 95.0,
+        "max": 99.0
+      },
+      "sleep_duration": {
+        "mean": 7.642574257425744,
+        "min": 7.5,
+        "max": 7.8
+      },
+      "daily_steps": 6113.8,
+      "daily_calories": 2441.0
+    },
+    "Hypertension": {
+      "total_records": 101,
+      "heart_rate": {
+        "mean": 83.8019801980198,
+        "min": 72.0,
+        "max": 99.0,
+        "std": 7.162429478857294
+      },
+      "hrv": {
+        "mean": 39.37623762376238,
+        "min": 31.0,
+        "max": 48.0,
+        "std": 4.088646438978344
+      },
+      "resting_hr": {
+        "mean": 83.8019801980198,
+        "min": 72.0,
+        "max": 99.0
+      },
+      "blood_oxygen": {
+        "mean": 94.98019801980197,
+        "min": 92.0,
+        "max": 97.0
+      },
+      "sleep_duration": {
+        "mean": 6.342574257425745,
+        "min": 6.2,
+        "max": 6.5
+      },
+      "daily_steps": 6496.8,
+      "daily_calories": 3020.8
+    },
+    "Heart_Disease": {
+      "total_records": 101,
+      "heart_rate": {
+        "mean": 117.99009900990099,
+        "min": 89.0,
+        "max": 158.0,
+        "std": 16.811005353342168
+      },
+      "hrv": {
+        "mean": 11.792079207920793,
+        "min": 0.0,
+        "max": 26.0,
+        "std": 6.321893437385936
+      },
+      "resting_hr": {
+        "mean": 117.99009900990099,
+        "min": 89.0,
+        "max": 158.0
+      },
+      "blood_oxygen": {
+        "mean": 90.83168316831683,
+        "min": 86.0,
+        "max": 94.0
+      },
+      "sleep_duration": {
+        "mean": 5.942574257425741,
+        "min": 5.8,
+        "max": 6.1
+      },
+      "daily_steps": 7425.8,
+      "daily_calories": 4076.4
+    },
+    "Diabetes": {
+      "total_records": 101,
+      "heart_rate": {
+        "mean": 75.17821782178218,
+        "min": 61.0,
+        "max": 88.0,
+        "std": 7.275157784686131
+      },
+      "hrv": {
+        "mean": 67.66336633663366,
+        "min": 58.0,
+        "max": 80.0,
+        "std": 5.774560117831959
+      },
+      "resting_hr": {
+        "mean": 75.17821782178218,
+        "min": 61.0,
+        "max": 88.0
+      },
+      "blood_oxygen": {
+        "mean": 96.06930693069307,
+        "min": 94.0,
+        "max": 98.0
+      },
+      "sleep_duration": {
+        "mean": 6.942574257425741,
+        "min": 6.8,
+        "max": 7.1
+      },
+      "daily_steps": 6015.4,
+      "daily_calories": 2621.0
+    }
+  },
+  "fl_results": {
+    "rounds_completed": 5,
+    "clients": 3,
+    "global_accuracy": 0.3317,
+    "duration_seconds": 12.45,
+    "data_distribution": {
+      "Hospital_1": 420,
+      "Hospital_2": 400,
+      "Hospital_3": 380
+    },
+    "privacy_metrics": {
+      "data_centralization": "NONE",
+      "raw_data_shared": false,
+      "model_updates_aggregated": true,
+      "differential_privacy": "ENABLED",
+      "non_iid_distribution": true,
+      "hipaa_compliant": true,
+      "gdpr_compliant": true
+    }
+  },
+  "predictions": [
+    {
+      "patient_profile": "Sample Patient 1",
+      "biomarkers": {
+        "heart_rate": 78,
+        "hrv": 65,
+        "blood_oxygen": 96
+      },
+      "predicted_condition": "Normal Health",
+      "confidence": 0.75,
+      "risk_factors": "None detected"
+    },
+    {
+      "patient_profile": "Sample Patient 2",
+      "biomarkers": {
+        "heart_rate": 88,
+        "hrv": 40,
+        "blood_oxygen": 95
+      },
+      "predicted_condition": "Hypertension",
+      "confidence": 0.68,
+      "risk_factors": "Elevated resting HR, Low HRV"
+    },
+    {
+      "patient_profile": "Sample Patient 3",
+      "biomarkers": {
+        "heart_rate": 125,
+        "hrv": 18,
+        "blood_oxygen": 91
+      },
+      "predicted_condition": "Heart Disease",
+      "confidence": 0.72,
+      "risk_factors": "Arrhythmia patterns, Critically Low HRV"
+    },
+    {
+      "patient_profile": "Sample Patient 4",
+      "biomarkers": {
+        "heart_rate": 80,
+        "hrv": 68,
+        "blood_oxygen": 97
+      },
+      "predicted_condition": "Diabetes",
+      "confidence": 0.55,
+      "risk_factors": "Irregular metabolic patterns"
+    }
+  ]
+}

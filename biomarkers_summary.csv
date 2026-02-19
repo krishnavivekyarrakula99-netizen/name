@@ -1,0 +1,5 @@
+Condition,Heart_Rate_Avg_bpm,HRV_Avg_ms,Resting_HR_bpm,Blood_Oxygen_pct,Sleep_Hours,Daily_Steps,Status
+Normal,66,82,66,97.9,7.6,6114,Baseline
+Hypertension,84,39,84,95.0,6.3,6497,Detected
+Heart_Disease,118,12,118,90.8,5.9,7426,Detected
+Diabetes,75,68,75,96.1,6.9,6015,Detected
